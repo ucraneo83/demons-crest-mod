@@ -15,7 +15,7 @@ Some tables were generated from the game's level data, and the small `.bin` file
 
 ## Credits
 What this project adds was built with Claude, from Anthropic, under the maintainer's supervision.
-It may be used by asking for permission and quoting the source.
+What this project adds is licensed under PolyForm Noncommercial 1.0.0; see [LICENSE](LICENSE).
 
 Demon's Crest, its data, characters and name belong to Capcom. This is an unofficial fan project,
 not connected with Capcom. Asar, Floating IPS and the emulators used for testing belong to their authors.
